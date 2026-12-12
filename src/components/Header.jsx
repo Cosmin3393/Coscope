@@ -8,8 +8,8 @@ import "./Header.css";
 const NAV_LINKS = [
   { to: "/movies", label: "Filme" },
   { to: "/quiz", label: "Quiz" },
-  { to: "/favourites", label: "Favorite" },
-  { to: "/about", label: "Despre" },
+  { to: "/favourites", label: "Favorites" },
+  { to: "/about", label: "About" },
 ];
 
 function Header() {

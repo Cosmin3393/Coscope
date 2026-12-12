@@ -24,3 +24,11 @@ export function getMovieCreditsEndpoint(id) {
 export function getImageUrl(path, size = "w500") {
   return path ? `${IMAGE_URL}/${size}${path}` : "/placeholder.png";
 }
+
+// Filme puse pentru QUIZ!!!!!
+export function getDiscoverEndpoint(genreId, era, pageNumber = 1) {
+  let url = `${BASE_URL}/discover/movie?api_key=${API_KEY}&with_genres=${genreId}&sort_by=popularity.desc&vote_count.gte=300&page=${pageNumber}`;
+  if (era === "recent") url += "&primary_release_date.gte=2015-01-01";
+  if (era === "classic") url += "&primary_release_date.lte=1999-12-31";
+  return url;
+}

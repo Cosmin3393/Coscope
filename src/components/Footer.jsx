@@ -8,6 +8,10 @@ function Footer() {
       <Container>
         <p className="text-light text-center m-0 py-3">
           Coscope © {year}. Toate drepturile rezervate.
+          <p className="text-muted text-center small m-0 pb-3">
+            This product uses the TMDB API but is not endorsed or certified by
+            TMDB.
+          </p>
         </p>
       </Container>
     </footer>
