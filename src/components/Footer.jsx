@@ -1,0 +1,17 @@
+import React from "react";
+import Container from "react-bootstrap/Container";
+
+function Footer() {
+  const year = new Date().getFullYear();
+  return (
+    <footer className="bg-dark">
+      <Container>
+        <p className="text-light text-center m-0 py-3">
+          Coscope © {year}. Toate drepturile rezervate.
+        </p>
+      </Container>
+    </footer>
+  );
+}
+
+export default Footer;
