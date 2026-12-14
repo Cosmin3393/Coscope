@@ -6,7 +6,7 @@
 
 .Header .nav img {
   width: auto;
-  height: 60px;
+  height: 150px;
 }
 
 .Header .menu-icon {
@@ -26,9 +26,15 @@
   color: var(--text-secondary) !important;
 }
 
+.Header nav .container > a {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
 @media (max-width: 768px) {
   .Header .nav img {
-    height: 45px;
+    height: 90px;
   }
 
   .Header .custom-dropdown-menu {
