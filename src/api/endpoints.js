@@ -10,11 +10,6 @@ export function getMovieDetailsEndpoint(id) {
   return `${BASE_URL}/movie/${id}?api_key=${API_KEY}`;
 }
 
-// Cauta dupa titlu
-export function getSearchEndpoint(query, pageNumber = 1) {
-  return `${BASE_URL}/search/movie?api_key=${API_KEY}&query=${encodeURIComponent(query)}&page=${pageNumber}`;
-}
-
 // Actori
 export function getMovieCreditsEndpoint(id) {
   return `${BASE_URL}/movie/${id}/credits?api_key=${API_KEY}`; // cast

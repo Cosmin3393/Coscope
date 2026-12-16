@@ -15,6 +15,9 @@ export function useFetch(url) {
 
     let ignore = false;
 
+    // Clear previous data when requesting a new URL
+    setData(null);
+    setError(null);
     setLoading(true);
 
     fetch(url)
@@ -28,7 +31,6 @@ export function useFetch(url) {
       .then((json) => {
         if (!ignore) {
           setData(json);
-          setError(null);
         }
       })
       .catch((err) => {

@@ -9,7 +9,6 @@ import MoviesQuiz from "./pages/MoviesQuiz";
 import Favorites from "./pages/Favorites";
 import About from "./pages/About";
 import Page404 from "./pages/Page404";
-import Search from "./pages/Search";
 
 function Layout() {
   return (
@@ -31,7 +30,6 @@ const router = createBrowserRouter([
       { index: true, element: <Home /> },
       { path: "movies", element: <Movies /> },
       { path: "movie/:id", element: <MovieDetails /> },
-      { path: "search", element: <Search /> },
       { path: "quiz", element: <MoviesQuiz /> },
       { path: "favourites", element: <Favorites /> },
       { path: "about", element: <About /> },
