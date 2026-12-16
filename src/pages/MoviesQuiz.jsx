@@ -2,7 +2,7 @@ import { useState } from "react";
 import { getDiscoverEndpoint } from "../api/endpoints";
 import MovieCard from "../components/MovieCard";
 
-// Genuri
+// ID gen filme
 const GENRES = [
   { value: 35, label: "Something funny" },
   { value: 28, label: "Action" },
@@ -28,7 +28,7 @@ function MoviesQuiz() {
     setLoading(true);
     setError(false);
 
-    // alege un nr random intre 1 si 5
+    // Alege un nr random intr 1 si 5
     const page = Math.floor(Math.random() * 5) + 1;
 
     fetch(getDiscoverEndpoint(genre, era, page))
@@ -38,7 +38,7 @@ function MoviesQuiz() {
         if (list.length === 0) {
           setError(true);
         } else {
-          // alege un film random din lista
+          // Alege un film random dintr-o lista de filme
           setMovie(list[Math.floor(Math.random() * list.length)]);
         }
       })
@@ -67,7 +67,7 @@ function MoviesQuiz() {
         </p>
       )}
 
-      {/* Resultat */}
+      {/* Result */}
       {movie && (
         <div>
           <h2 className="h4 mb-4">Tonight you should watch:</h2>

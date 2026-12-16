@@ -4,22 +4,10 @@ import { getMovieDetailsEndpoint, getImageUrl } from "../api/endpoints";
 
 function MovieDetails() {
   const { id } = useParams();
+  const { data, loading, error } = useFetch(getMovieDetailsEndpoint(id));
 
-  const { data, loading, error } = useFetch(
-    id ? getMovieDetailsEndpoint(id) : null,
-  );
-
-  if (loading || !data) {
-    return <p className="text-light p-4">Loading movie...</p>;
-  }
-
-  if (error) {
-    return <p className="text-light p-4">Error: {error}</p>;
-  }
-
-  if (!data.id) {
-    return <p className="text-light p-4">Movie not found.</p>;
-  }
+  if (loading) return <p className="text-light p-4">Loading...</p>;
+  if (error) return <p className="text-light p-4">Error: {error}</p>;
 
   return (
     <div className="container py-5">
@@ -28,26 +16,17 @@ function MovieDetails() {
           <img
             className="movie-poster rounded"
             src={getImageUrl(data.poster_path)}
-            alt={data.title || "Movie poster"}
+            alt={data.title}
           />
         </div>
 
         <div className="col-12 col-md-8">
           <h1>{data.title}</h1>
-
           <p>
-            <span className="rating">
-              {typeof data.vote_average === "number"
-                ? data.vote_average.toFixed(1)
-                : "N/A"}
-            </span>
-
-            <span className="text-muted ms-3">
-              {data.release_date || "Unknown"}
-            </span>
+            <span className="rating">{data.vote_average.toFixed(1)}</span>
+            <span className="text-muted ms-3">{data.release_date}</span>
           </p>
-
-          <p>{data.overview || "No description available."}</p>
+          <p>{data.overview}</p>
         </div>
       </div>
     </div>

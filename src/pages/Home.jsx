@@ -18,9 +18,6 @@ function Home() {
         <Link to="/movies" className="btn btn-primary">
           Browse movies
         </Link>
-        <Link to="/quiz" className="btn btn-outline-light ms-2">
-          What should I watch?
-        </Link>
       </section>
 
       <h2 className="mb-4">Popular right now</h2>
@@ -30,15 +27,11 @@ function Home() {
 
       {data && (
         <div className="row g-4">
-          {data.results.slice(0, 4).map(
-            (
-              movie, //pastrez doar primele 4 filme
-            ) => (
-              <div key={movie.id} className="col-6 col-md-4 col-lg-3">
-                <MovieCard movie={movie} />
-              </div>
-            ),
-          )}
+          {data.results.slice(0, 4).map((movie) => (
+            <div key={movie.id} className="col-6 col-md-4 col-lg-3">
+              <MovieCard movie={movie} />
+            </div>
+          ))}
         </div>
       )}
     </div>
