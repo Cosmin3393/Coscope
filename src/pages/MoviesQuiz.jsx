@@ -67,7 +67,7 @@ function MoviesQuiz() {
         </p>
       )}
 
-      {/* Result */}
+      {/* Resultat */}
       {movie && (
         <div>
           <h2 className="h4 mb-4">Tonight you should watch:</h2>

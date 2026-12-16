@@ -1,0 +1,54 @@
+.search-page {
+  padding: 40px;
+  min-height: 70vh;
+}
+
+.search-page h1 {
+  margin-bottom: 25px;
+}
+
+.search-bar {
+  display: flex;
+  gap: 12px;
+  max-width: 650px;
+  margin-bottom: 35px;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 14px 18px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.search-bar button {
+  padding: 14px 25px;
+  border: none;
+  border-radius: 8px;
+  background: #e50914;
+  color: white;
+  cursor: pointer;
+}
+
+.search-bar button:hover {
+  background: #b20710;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 25px;
+}
+
+.movie-card img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.movie-card h3 {
+  margin-top: 10px;
+  font-size: 16px;
+}

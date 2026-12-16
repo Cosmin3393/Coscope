@@ -7,6 +7,7 @@ import "./Header.css";
 // Link-uri
 const NAV_LINKS = [
   { to: "/movies", label: "Filme" },
+  { to: "/search", label: "Search" },
   { to: "/quiz", label: "Quiz" },
   { to: "/favourites", label: "Favorites" },
   { to: "/about", label: "About" },
